@@ -1,0 +1,41 @@
+{
+  "name": "dsh-wsl-bash",
+  "version": "0.3.0",
+  "description": "DSH plugin: adds an independent `wsl-bash` tool that runs commands inside WSL (Windows Subsystem for Linux), alongside the default PowerShell terminal.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "wsl",
+    "bash",
+    "cordis"
+  ],
+  "license": "MIT",
+  "author": "DeepSeek Harness (deepseek-v4-flash)",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.1.0",
+    "@deepseek-ai/schemastery": ">=0.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kevin090820/dsh-wsl-bash.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kevin090820/dsh-wsl-bash/issues"
+  },
+  "homepage": "https://github.com/kevin090820/dsh-wsl-bash#readme"
+}
